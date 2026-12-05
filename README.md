@@ -1,7 +1,7 @@
 # NetraVerse
 
 **Passive cyber-threat detection for one-way IP traffic**  
-Smart India Hackathon 2025 · Problem Statement **SIH26145** · Team **AetherIQ**
+Smart India Hackathon 2026 · Problem Statement **SIH26145** · Team **AetherIQ**
 
 NetraVerse is a prototype for detecting suspicious behavior in a passive copy of network traffic. It is designed for monitoring enclaves connected through port mirroring or a data diode: traffic enters the analysis environment, while the detector has no path to query, probe, block, or reconfigure the observed network. The output is a stream of labelled alerts with confidence scores and the traffic features that support them.
 
